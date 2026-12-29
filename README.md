@@ -1,3 +1,5 @@
+Last updated: 2026-12-02
+
 # مكتبة hatchling للغة APL
 
 نظام بناء الحزم. كلمات عربية للغة APL تلف حزمة Python الحقيقية `hatchling`.
